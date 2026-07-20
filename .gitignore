@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App runtime artifacts
+videos/*
+!videos/.gitkeep
+audio/*
+!audio/.gitkeep
+transcripts/*
+!transcripts/.gitkeep
+summaries/*
+!summaries/.gitkeep
+tmp/
+*.wav
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Model caches (optional local override)
+.cache/
+
+# Secrets
+.env
